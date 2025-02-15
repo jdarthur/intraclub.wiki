@@ -2,7 +2,7 @@
 This repository hosts a React/Golang/MongoDB web application used for team administration, league information / scores, and a live scoreboard during match day.
 
 ## Top-level types
-- Users: people who play tennis, manage a team, or otherwise use the Intraclub web application
+- [Users](https://github.com/jdarthur/intraclub/wiki/User): people who play tennis, manage a team, or otherwise use the Intraclub web application
 - LeagueSeason: tennis seasons composed of several Teams who compete for Playoff spots in order to win a league championship
 - Blurbs: Blog-style posts which summarize an event during a LeagueSeason
 - Ratings: Rating structure to roughly sort Users in a LeagueSeason by skill level
