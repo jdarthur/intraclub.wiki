@@ -2,9 +2,13 @@
 A `User` is someone who participates in Intraclub
 
 ## Fields
-- First Name
-- Last Name
-- Email Address
+- `FirstName`: First name of this particular `User`
+- `LastName`: Last name of this particular `User`
+- `Phone number`: Phone number to contact this `User`
+- `EmailAddress`: Email address to contact this `User`
+  - `Unique` constraint
+  - `Primary Key` for this record
+  - `User`s are registered by `EmailAddress` and use an emailed one-time-use link for sign-in
 
 ## Assignment types
 - User-to-role (one-to-many)
