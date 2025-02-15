@@ -10,6 +10,7 @@ type Season struct {
    Weeks         []RecordId // IDs of each Week of this Season[
    Draft         RecordId   // Draft results for this Season
 }
+```
 
 ## Field constraints
  - `Season` record is created after a `Draft` has completed
