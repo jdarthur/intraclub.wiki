@@ -1,4 +1,4 @@
-# User
+
 A `User` is someone who participates in Intraclub
 
 ## Fields
