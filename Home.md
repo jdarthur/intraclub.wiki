@@ -3,7 +3,7 @@ This repository hosts a React/Golang/MongoDB web application used for team admin
 
 ## Top-level types
 - [Users](https://github.com/jdarthur/intraclub/wiki/User): people who play tennis, manage a team, or otherwise use the Intraclub web application
-- LeagueSeason: tennis seasons composed of several Teams who compete for Playoff spots in order to win a league championship
+- [Season](https://github.com/jdarthur/intraclub/wiki/Season): tennis seasons composed of several Teams who compete for Playoff spots in order to win a league Championship
 - Blurbs: Blog-style posts which summarize an event during a LeagueSeason
 - Ratings: Rating structure to roughly sort Users in a LeagueSeason by skill level
 - Formats: Set of Rating parings which will make up a Lineup during a given Week of a LeagueSeason
